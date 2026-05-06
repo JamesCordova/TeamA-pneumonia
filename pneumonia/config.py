@@ -17,6 +17,7 @@ LOG_PATH = os.getenv("LOG_PATH", "logs/")
 # Data Configuration
 DATA_RAW_PATH = "data/raw/"
 DATA_PROCESSED_PATH = "data/processed/"
+DATA_EXTERNAL_PATH = "data/external/"
 
 # Training Configuration
 RANDOM_SEED = 42
